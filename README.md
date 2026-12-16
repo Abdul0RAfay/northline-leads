@@ -63,7 +63,7 @@ Google Sheets and outbound email are off unless the env vars below are set. The 
 - `RESEND_API_KEY` and `EMAIL_FROM`: send with Resend. Status becomes **Sent**.
 - `SMTP_HOST` and `EMAIL_FROM` (and optional `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`): send with SMTP when Resend is not set.
 
-`AUTH_SECRET` should be set before anyone outside the studio signs in. Without it, sign-in still works and the workspace shows a warning. `CRON_SECRET` must be set or the cron route returns 401. Vercel cron is declared in `vercel.json` as every 15 minutes.
+`AUTH_SECRET` should be set before anyone outside the studio signs in. Without it, sign-in still works and the workspace shows a warning. `CRON_SECRET` must be set or the cron route returns 401. Vercel cron is declared in `vercel.json` as once per day at 03:00 UTC.
 
 The Mongo connection uses `dbName` `northline` (override with `MONGODB_DB`), so a shared Atlas URI cannot write another application's database. The pool is small for a serverless host: `maxPoolSize` 5, `minPoolSize` 0, idle connections drop after 20 seconds. If staff start seeing slow saves, check Atlas `connections.current` and driver `ConnectionCheckOutFailed` before raising the pool.
 
