@@ -1,0 +1,39 @@
+{
+  "name": "northline-leads",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "seed": "tsx scripts/seed.ts"
+  },
+  "dependencies": {
+    "@dnd-kit/core": "^6.3.1",
+    "bcryptjs": "^3.0.3",
+    "lucide-react": "^1.7.0",
+    "mongoose": "^9.1.2",
+    "next": "16.5.2",
+    "next-auth": "5.0.0-beta.32",
+    "nodemailer": "^7.0.12",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "^4.3.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^20",
+    "@types/nodemailer": "^7.0.4",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.2",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5",
+    "vitest": "3.2.4"
+  }
+}
